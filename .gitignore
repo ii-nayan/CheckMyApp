@@ -1,0 +1,21 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local behavioural analytics database and SQLite sidecar files
+behaviour.db
+behaviour.db-*
+
+# Local logs and desktop files
+*.log
+.DS_Store
+Thumbs.db
